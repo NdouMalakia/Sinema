@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MovieTime Booking System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>MovieTime 🎬</h1>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#movies">Movies</a></li>
+            <li><a href="#booking">Book Tickets</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+    <h2>Book Your Favorite Movies Online</h2>
+    <p>Fast • Easy • Secure</p>
+    <a href="#booking" class="btn">Book Now</a>
+</section>
+
+<!-- MOVIES -->
+<section id="movies" class="section">
+    <h2>Now Showing</h2>
+    <div class="movie-container">
+        <div class="movie-card">
+            <h3>Avengers</h3>
+            <p>Action / Adventure</p>
+        </div>
+        <div class="movie-card">
+            <h3>Spider-Man</h3>
+            <p>Action / Fantasy</p>
+        </div>
+        <div class="movie-card">
+            <h3>Frozen 2</h3>
+            <p>Animation / Family</p>
+        </div>
+    </div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking" class="section">
+    <h2>Book Tickets</h2>
+
+    <form id="bookingForm">
+        <input type="text" id="name" placeholder="Your Name">
+
+        <select id="movie">
+            <option value="">Select Movie</option>
+            <option value="10">Avengers - $10</option>
+            <option value="8">Spider-Man - $8</option>
+            <option value="6">Frozen 2 - $6</option>
+        </select>
+
+        <select id="time">
+            <option value="">Select Show Time</option>
+            <option value="10:00 AM">10:00 AM</option>
+            <option value="1:00 PM">1:00 PM</option>
+            <option value="4:00 PM">4:00 PM</option>
+            <option value="7:00 PM">7:00 PM</option>
+        </select>
+
+        <input type="number" id="tickets" placeholder="Number of Tickets" min="1">
+
+        <h3>Add Offers</h3>
+        <label><input type="checkbox" value="5" class="extras"> Popcorn ($5)</label>
+        <label><input type="checkbox" value="3" class="extras"> Drink ($3)</label>
+
+        <button type="submit">Calculate Total</button>
+    </form>
+
+    <p id="totalPrice"></p>
+    <button id="payBtn" style="display:none;">Proceed to Payment</button>
+</section>
+
+<!-- RECEIPT -->
+<section id="receiptSection" class="section" style="display:none;">
+    <h2>Transaction Receipt</h2>
+    <div id="receipt"></div>
+    <button onclick="printReceipt()">Print Receipt</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>Contact: Malakia | 0728655824 | malakiandou14@gmail.com</p>
+    <p>&copy; 2026 MovieTime Booking System</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
